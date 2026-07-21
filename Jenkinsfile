@@ -5,46 +5,36 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                echo 'Repository cloned successfully'
+                checkout scm
             }
         }
 
-        stage('Python Version') {
+        stage('Build Docker Images') {
             steps {
-                bat 'python --version'
+                bat 'docker compose build'
             }
         }
 
-        stage('Install Backend Dependencies') {
+        stage('Start Containers') {
             steps {
-                dir('backend') {
-                    bat 'pip install -r requirements.txt'
-                }
+                bat 'docker compose up -d'
             }
         }
 
-        stage('Node Version') {
+        stage('Verify Containers') {
             steps {
-                bat 'node --version'
-                bat 'npm --version'
+                bat 'docker ps'
             }
         }
+    }
 
-        stage('Install Frontend') {
-            steps {
-                dir('frontend') {
-                    bat 'npm install'
-                }
-            }
+    post {
+        success {
+            echo 'Application deployed successfully!'
         }
 
-        stage('Build Frontend') {
-            steps {
-                dir('frontend') {
-                    bat 'npm run build'
-                }
-            }
+        failure {
+            echo 'Deployment failed.'
         }
-
     }
 }
