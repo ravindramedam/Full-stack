@@ -1,8 +1,7 @@
 from pymongo import MongoClient
+from app.config import MONGO_URI
 
-client = MongoClient(
-    "mongodb+srv://Ravindra:Mongodb123@cluster0.lelc4rt.mongodb.net/?appName=Cluster0"
-)
+client = MongoClient(MONGO_URI)
 
 db = client["repository_analyzer"]
 
