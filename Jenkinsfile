@@ -15,11 +15,12 @@ pipeline {
             }
         }
 
-        stage('Start Containers') {
-            steps {
-                bat 'docker compose up -d'
-            }
-        }
+        stage('Deploy') {
+    steps {
+        bat 'docker compose down'
+        bat 'docker compose up -d --build'
+    }
+}
 
         stage('Verify Containers') {
             steps {
