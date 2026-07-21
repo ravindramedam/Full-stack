@@ -8,7 +8,7 @@ pipeline {
             }
         }
 
-        stage('Test') {
+        stage('Build') {
             steps {
                 echo 'Jenkins is working!'
             }
