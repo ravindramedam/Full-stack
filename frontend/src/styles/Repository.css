@@ -1,0 +1,101 @@
+.repository-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    padding: 40px;
+
+    background: #f5f7fb;
+
+    min-height: 100vh;
+
+}
+
+.repository-card {
+
+    width: 1100px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+
+}
+
+.repository-card h1 {
+
+    text-align: center;
+
+    color: #0078d4;
+
+}
+
+.repository-card h2 {
+
+    text-align: center;
+
+    color: gray;
+
+    margin-bottom: 30px;
+
+}
+
+.file-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+.file-table th {
+
+    background: #0078d4;
+
+    color: white;
+
+    padding: 12px;
+
+}
+
+.file-table td {
+
+    border: 1px solid #ddd;
+
+    padding: 12px;
+
+    text-align: center;
+
+}
+
+.file-table tr:nth-child(even) {
+
+    background: #f7f7f7;
+
+}
+
+.view-btn {
+
+    background: #0078d4;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 12px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+.view-btn:hover {
+
+    background: #005fa3;
+
+}

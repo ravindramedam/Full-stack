@@ -1,0 +1,28 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+
+import AzureProvider from "./context/AzureContext";
+import GitHubProvider from "./context/GitHubContext";
+
+import App from "./App";
+
+import "./index.css";
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+
+    <BrowserRouter>
+
+        <AzureProvider>
+
+            <GitHubProvider>
+
+                <App />
+
+            </GitHubProvider>
+
+        </AzureProvider>
+
+    </BrowserRouter>
+
+);

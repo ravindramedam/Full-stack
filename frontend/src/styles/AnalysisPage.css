@@ -1,0 +1,17 @@
+.analysis-page {
+    padding: 30px;
+    background: #f5f5f5;
+    min-height: 100vh;
+}
+
+.analysis-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.12);
+}
+
+.analysis-title {
+    color: #2563eb;
+    margin-bottom: 20px;
+}

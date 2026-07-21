@@ -1,0 +1,231 @@
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 20px;
+}
+
+.dashboard-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 8px 0;
+}
+
+.dashboard-subtitle {
+    font-size: 16px;
+    color: #64748b;
+    margin: 0;
+}
+
+.new-btn {
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2), 0 2px 4px -1px rgba(37, 99, 235, 0.1);
+    transition: all 0.2s ease-in-out;
+}
+
+.new-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.3), 0 4px 6px -2px rgba(37, 99, 235, 0.05);
+}
+
+.repo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 30px;
+}
+
+.repo-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    padding: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+}
+
+.repo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-color: #cbd5e1;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.platform-badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    text-transform: uppercase;
+}
+
+.platform-badge.github {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.platform-badge.azure {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.analysis-date {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.repo-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 0 0 6px 0;
+    word-break: break-all;
+}
+
+.repo-meta {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+}
+
+.repo-branch {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 20px 0;
+}
+
+.repo-branch code {
+    background: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #334155;
+    font-family: Consolas, Monaco, monospace;
+}
+
+.repo-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    background: #f8fafc;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    margin-top: auto;
+}
+
+.metric-box {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.metric-val {
+    font-size: 16px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.metric-lbl {
+    font-size: 10px;
+    font-weight: 500;
+    color: #94a3b8;
+    text-transform: uppercase;
+    margin-top: 2px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    box-shadow: 0 2px 4px rgba(220, 38, 38, 0.3);
+}
+
+.status-msg {
+    text-align: center;
+    font-size: 16px;
+    color: #64748b;
+    padding: 40px;
+}
+
+.error-msg {
+    color: #ef4444;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 80px 40px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 2px dashed #cbd5e1;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+.empty-state h3 {
+    font-size: 20px;
+    color: #334155;
+    margin: 0 0 10px 0;
+}
+
+.empty-state p {
+    color: #64748b;
+    margin: 0 0 24px 0;
+}
+
+.empty-new-btn {
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(37, 99, 235, 0.1);
+    transition: all 0.2s;
+}
+
+.empty-new-btn:hover {
+    background: #1d4ed8;
+}
